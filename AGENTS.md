@@ -1,6 +1,6 @@
 # Guía de estilo para diapositivas · Conquer Blocks
 
-Instrucciones para que cualquier agente genere presentaciones HTML autocontenidas siguiendo exactamente la estética de `Clase_Linux_ConquerBlocks.html` y los recursos de `Conquer-Assets/`.
+Instrucciones para que cualquier agente genere presentaciones HTML autocontenidas siguiendo exactamente la estética de `./Clases/Clase_Linux_Conquerblocks_0.html` y los recursos de `Conquer-Assets/`.
 
 ---
 
