@@ -1,0 +1,13 @@
+Conquer Blocks · tipografías
+
+ACENTO · Funnel Display
+  Solo en las dos palabras de acción del titular. Peso 400.
+  https://fonts.google.com/specimen/Funnel+Display
+
+BASE · Inter
+  Textos, navegación, botones y titulares de todas las marcas.
+  https://fonts.google.com/specimen/Inter
+
+Las tipografías de Google Fonts se descargan gratis desde esos enlaces.
+
+Archivos incluidos en la carpeta Fuentes: Funnel Display, Inter (.ttf, licencia SIL Open Font License). Instálalos para abrir los archivos editables con la tipografía correcta.

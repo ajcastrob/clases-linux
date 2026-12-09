@@ -1,0 +1,14 @@
+Conquer Blocks · Brand kit
+
+Lineamientos.pdf en esta carpeta: cómo usar la marca.
+
+01 Logos        PNG y SVG de todas las versiones y composiciones
+02 Colores      paleta, CSS del gradiente y hoja de color
+03 Conquies     exclusivos y generales en sticker, sticker color, trazo blanco, trazo negro y vidrio (SVG y PNG)
+04 Tipografias  archivos .ttf de la tipografía base y de acento, y dónde descargarlas
+05 Fondos       gradientes en 4 formatos, fondos limpios (sin texto) y sellos en PNG y SVG transparentes
+06 Texturas     textura de la marca (SVG y PNG) y papeles
+07 Tags         etiquetas vacías en PNG transparente (corto, medio, largo) para poner el texto encima
+08 Ejemplos     piezas de ejemplo ya armadas
+
+Generado desde Conquer Lab (lab.conquerx.com).

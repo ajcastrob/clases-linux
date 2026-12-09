@@ -1,0 +1,11 @@
+Conquer Blocks · colores
+
+#FFBF00   RGB 255 191 0   Inicio del gradiente
+#FF8000   RGB 255 128 0   Color del medio (botones secundarios y enlaces)
+#FF4000   RGB 255 64 0   Final del gradiente
+
+Neutros
+#0A0A0A   RGB 10 10 10   Negro de marca
+#FFFFFF   RGB 255 255 255   Blanco
+#F1EDE0   RGB 241 237 224   Papel crema
+#F7F4EC   RGB 247 244 236   Papel crema 40 %
