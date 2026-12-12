@@ -1,6 +1,15 @@
 # Guía de estilo para diapositivas · Conquer Blocks
 
-Instrucciones para que cualquier agente genere presentaciones HTML autocontenidas siguiendo exactamente la estética de `./Clases/Clase_Linux_Conquerblocks_0.html` y los recursos de `Conquer-Assets/`.
+Instrucciones para que cualquier agente genere presentaciones HTML autocontenidas siguiendo exactamente la estética de `./Clases/Modulo_01_Entorno_de_trabajo/Clase_Linux_Conquerblocks_Introduccion_GNU_LINUX_0.html` y los recursos de `Conquer-Assets/`.
+
+## Preparación de cada clase
+
+- Guardar cada presentación en la carpeta de su módulo dentro de `Clases/`. Nombrar cada HTML con el patrón `Clase_Linux_Conquerblocks_<Tema>_<numero>.html`. Escribir el tema sin tildes, separar las palabras con guiones bajos y conservar el número del archivo al adaptar una clase existente.
+
+- Consultar el [sílabo del curso](./silabo.md) antes de crear o adaptar una presentación en `Clases/`. Identificar la sesión por su tema y objetivo de aprendizaje, ya que la numeración del sílabo comienza en 1 y los archivos existentes comienzan en 0.
+- Tomar del sílabo el orden, el alcance y el objetivo de la sesión. Recuperar el ejemplo o la habilidad de la clase anterior y comprobar el aprendizaje según el tipo de sesión. En las clases de cron y SSH, usar un ejemplo comentado y cerrar con una pregunta que el alumnado pueda responder con sus propias palabras. Si ese resultado se reutiliza en una sesión posterior, indicar qué debe conservar.
+- Planificar **45 minutos por clase**. Dedicar los primeros **30 minutos** a explicación, demostración y práctica según el programa, y reservar los últimos **15 minutos** para preguntas y consultas.
+- Usar **un máximo de 10 diapositivas en total por clase**, contando portada, cierre y cualquier pantalla dedicada a preguntas. Ajustar la cantidad a la práctica. Llevar los comandos de referencia y los detalles de la demostración a las notas del ponente cuando corresponda.
 
 ---
 
